@@ -1,0 +1,88 @@
+if __name__ == '__main__':
+    # Zadanie 1:
+    # print("0 > 1 :", 0 > 1)
+    # print("0 <= 1 :", 0 <= 1)
+    # print("0 >= 1 :", 0 >= 1)
+    # print("1 == 0 :", 1 == 0)
+    # print("1 == 1 :", 1 == 1)
+    # print("1 != 0 :", 1 != 0)
+    # print("1 != 1 :", 1 != 1)
+    #
+    # Zadanie 2:
+    # var_int_x = int(input("Podaj zmienna x: "))
+    # var_int_y = int(input("Podaj zmienna y: "))
+    # print("2x+5y = ", 2*var_int_x+5*var_int_y)
+    #
+    # Zadanie 3:
+    # var_string_name = input("podaj imie: ")
+    # var_string_surname = input("podaj nazwisko: ")ś
+    # var_int_age = int(input("podaj wiek: "))
+    # var_string_academy = input("podaj kierunek studiów: ")
+    # print("Jestem " + var_string_name+ " "+ var_string_surname + " mam " + str(var_int_age) + " lat, studiuje " + var_striśng_academy + "." )
+
+    #Zadanie 4:
+    # if (1+2+10+20000001+4+347586970885) == 321784560456434534646 :
+    #     print("To działanie równa się liczbie 321784560456434534646")
+    # else:
+    #     print("To działanie nie równa się liczbie 321784560456434534646, poprawny wynik to ", (1+2+10+20000001+4+347586970885))
+
+    # Zadanie 5:
+    # var_int_x = int(input("Podaj zmienna x: "))
+    # var_int_y = int(input("Podaj zmienna y: "))
+    # if (var_int_x+var_int_y) % 2 == 0:
+    #     print("suma twoich liczb jest parzysta")
+    # else:
+    #     print("suma twoich liczb nie jest parzysta")
+
+    # Zadanie 6:
+    # var_int_x = int(input("Podaj zmienna x: "))
+    # var_int_y = int(input("Podaj zmienna y: "))
+    # var_char_sign = input("(+,-,*,/) Podaj znak działania: ")
+    # match var_char_sign:
+    #     case "+":
+    #         print(var_int_x+var_int_y)
+    #     case "-":
+    #         print(var_int_x-var_int_y)
+    #     case "*":
+    #         print(var_int_x * var_int_y)
+    #     case "/":
+    #         if var_int_y == 0:
+    #             print("Nie dziel przez 0!")
+    #         else:
+    #             print(round((var_int_x / var_int_y), 2))
+    #     case _:
+    #         print("Error")
+
+    # Zadanie 7:
+    # var_int_x = int(input("Podaj zmienna x: "))
+    # print("(x > 1 and x < 13) : ", (var_int_x > 1 and var_int_x < 13))
+    # print("(x != 5 or x < 0) : ", (var_int_x != 5 and var_int_x < 0))
+
+    #---------------------------------------
+
+    # Zadanie 1:
+    # person = {
+    #     'name' : input("podaj imie: "),
+    #     'surname' : input("podaj nazwisko: "),
+    #     'age' : int(input("podaj wiek: ")),
+    #     'nutrition' : input("Czy zdrowo się odżywiasz? "),
+    #     'sport' : input("Czy lubisz sport? "),
+    #     'academy' : input("podaj kierunek studiów: "),
+    #     'food' : input("Podaj ulubione jedzenie: "),
+    #     'film' : input("Podaj ulubiony film: ")
+    # }
+    # for key, value in person.items():
+    #     print(key , ":" , value)
+
+    # Zadanie 2:
+
+
+    # Zadanie 3:
+
+
+    # Zadanie 4:
+    # var_string_name = input("Podaj imie: ")
+    # if var_string_name == "Janusz" or var_string_name == "Grażyna" :
+    #     print("Twoje podane imie to Janusz lub Grażyna")
+
+    print("")
