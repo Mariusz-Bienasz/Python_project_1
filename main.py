@@ -18,7 +18,7 @@ if __name__ == '__main__':
     # var_string_surname = input("podaj nazwisko: ")ś
     # var_int_age = int(input("podaj wiek: "))
     # var_string_academy = input("podaj kierunek studiów: ")
-    # print("Jestem " + var_string_name+ " "+ var_string_surname + " mam " + str(var_int_age) + " lat, studiuje " + var_striśng_academy + "." )
+    # print("Jestem " + var_string_name+ " "+ var_string_surname + " mam " + str(var_int_age) + " lat, studiuje " + var_string_academy + "." )
 
     #Zadanie 4:
     # if (1+2+10+20000001+4+347586970885) == 321784560456434534646 :
@@ -56,7 +56,7 @@ if __name__ == '__main__':
     # Zadanie 7:
     # var_int_x = int(input("Podaj zmienna x: "))
     # print("(x > 1 and x < 13) : ", (var_int_x > 1 and var_int_x < 13))
-    # print("(x != 5 or x < 0) : ", (var_int_x != 5 and var_int_x < 0))
+    # print("(x != 5 or x < 0) : ", (var_int_x != 5 or var_int_x < 0))
 
     #---------------------------------------
 
@@ -75,14 +75,35 @@ if __name__ == '__main__':
     #     print(key , ":" , value)
 
     # Zadanie 2:
-
+    # person = {
+    #     'name' : input("podaj imie: "),
+    #     'surname' : input("podaj nazwisko: "),
+    #     'age' : int(input("podaj wiek: ")),
+    #     'job' : input("podaj zawód: "),
+    #     'birth' : input("podaj miejsce urodzenia: "),
+    #     'interests' : input("podaj swoje zainteresowania: ")
+    # }
+    #
+    # txt = (
+    #     f"Nazywam się {person.get('name')} {person.get('surname')}. \n"
+    #     f"Mam {person.get('age')} lat. \n"
+    #     f"Urodziłem/am się w miejscowości {person.get('birth')}. \n"
+    #     f"Obecnie pracuje jako {person.get('job')}, stale podnosząc swoje kompetencje. \n"
+    #     f"W wolnych chwilach oddaję się mojej pasji, jaką są {person.get('interests')}. \n"
+    # )
+    #
+    # print(txt)
 
     # Zadanie 3:
 
 
     # Zadanie 4:
     # var_string_name = input("Podaj imie: ")
-    # if var_string_name == "Janusz" or var_string_name == "Grażyna" :
-    #     print("Twoje podane imie to Janusz lub Grażyna")
-
-    print("")
+    # if var_string_name == "Janusz":
+    #     print("Twoje podane imie to Janusz")
+    # elif var_string_name == "Grażyna":
+    #     print("Twoje podane imie to Grażyna")
+    # else:
+    #     print("error")
+    #
+     print("")
